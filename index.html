@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medarot Dual: Kabuto Ver. - English Translation</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; max-width: 820px; margin: 0 auto; padding: 24px 18px 60px; color: #1d1d1f; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #15161a; } table, th, td { border-color: #3a3d46 !important; } code, pre { background: #22252c !important; } a { color: #8fb8ff; } .btn { background: #3b6fd6 !important; } }
+  h1 { font-size: 1.9rem; margin: 0.4em 0 0.2em; }
+  h2 { font-size: 1.3rem; margin-top: 2em; border-bottom: 1px solid #d0d4da; padding-bottom: 0.2em; }
+  .meta { color: #666; font-size: 0.95rem; }
+  code { background: #f1f2f4; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; word-break: break-all; }
+  pre { background: #f1f2f4; padding: 10px 12px; border-radius: 6px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { border: 1px solid #d0d4da; padding: 8px 10px; text-align: left; vertical-align: top; }
+  .btn { display: inline-block; background: #2563eb; color: #fff !important; text-decoration: none; padding: 9px 16px; border-radius: 6px; font-weight: 600; margin: 4px 6px 4px 0; }
+  ol li, ul li { margin: 0.35em 0; }
+  .note { border-left: 4px solid #d9a400; padding: 6px 12px; background: rgba(217,164,0,0.08); }
+</style>
+</head>
+<body>
+<h1>Medarot Dual: Kabuto Ver. — English Translation</h1>
+<p><a class="btn" href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Download patch (ZIP)</a> <a href="https://github.com/StepPhone/medarot-dual-kabuto-english#readme">Installation guide on GitHub</a></p>
+<p>By <strong>StepPhone of the StepHackerZ</strong>. <strong>Patch v1.0-beta — first public release.</strong></p>
+<p>An unofficial English fan translation for the Japanese Nintendo 3DS game <strong>Medarot Dual: Kabuto Ver.</strong> (メダロットDUAL カブトVer.), title ID <strong>000400000009EF00</strong> (product code CTR-P-AQVJ).</p>
+<p>The patch is a LayeredFS mod package: it adds English text, English graphics and small code patches on top of your own Japanese game. It does not modify or include the game ROM. No ROM, CIA, update, emulator or save file is included.</p>
+
+<h2>Download</h2>
+<p>Get the patch from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/tag/v1.0-beta">v1.0-beta release</a> or from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/tree/main/downloads">downloads folder</a>:</p>
+<table>
+  <tr><th>File</th><th>SHA-256</th></tr>
+  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,197,251 bytes)</td><td><code>e5196bf7d8057f675988be5b9211002028c002126b7d0d85c7be1cb1315120a0</code></td></tr>
+</table>
+<p>The checksum is also in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a>. Package verification data is in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/verification.json">verification.json</a>.</p>
+<p class="note">The automatic GitHub "Source code" ZIP files are the repository itself, not the patch. Use the download above.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li>Your own copy of the Japanese game <strong>Medarot Dual: Kabuto Ver.</strong> (Nintendo 3DS, title ID <code>000400000009EF00</code>).</li>
+  <li><strong>Azahar</strong> (tested with 2127.1.1 on Windows) or another Citra/Lime3DS/Azahar-based emulator (not tested), <strong>or</strong> a modded 3DS with <strong>Luma3DS</strong> (not tested on hardware).</li>
+  <li>The Japanese base version of the game. Game update 1.1 was not tested with this patch.</li>
+</ul>
+<p>Back up your saves before you install anything. Installing or removing this patch does not edit your saves.</p>
+
+<h2>Install in Azahar</h2>
+<ol>
+  <li>Close Azahar completely.</li>
+  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.0-beta.zip</code>. You get one folder named <code>000400000009ef00</code> with <code>exefs</code>, <code>romfs</code> and <code>FILES.txt</code> inside it.</li>
+  <li>In Azahar, right-click <strong>Medarot Dual - Kabuto Ver.</strong> in the game list and choose <strong>Open Mods Location</strong>.
+    <br>If your build does not show this option, open the <strong>File</strong> menu, choose <strong>Open Azahar Folder</strong>, then open <code>load/mods/</code>. Create the <code>mods</code> folder if it does not exist.</li>
+  <li>Copy the extracted <code>000400000009ef00</code> folder into that <code>mods</code> folder.
+    <br>If <code>mods/000400000009ef00</code> already exists (for example from an older patch), open it and copy the new <code>exefs</code> and <code>romfs</code> folders inside, then replace the old files.</li>
+  <li>Start Azahar and launch the Japanese game.</li>
+</ol>
+<p>The files must end up here:</p>
+<pre>Azahar user folder/load/mods/000400000009ef00/exefs/code.bin
+Azahar user folder/load/mods/000400000009ef00/romfs/...</pre>
+<p>On Windows the Azahar user folder is <code>C:\Users\&lt;you&gt;\AppData\Roaming\Azahar</code>.</p>
+<p class="note">Do not load a save state that you made before installing the patch: a save state keeps the old game data in memory and can show old text or fail. Start the game normally and load an in-game save.</p>
+
+<h2>Install on a 3DS with Luma3DS</h2>
+<p>Physical 3DS hardware was <strong>not tested</strong> with this patch. These steps follow the standard Luma3DS game patching layout (LayeredFS).</p>
+<ol>
+  <li>Make sure Luma3DS game patching is on. Hold <strong>Select</strong> while you power on the 3DS to open the Luma3DS config. Check that <strong>Enable game patching</strong> is enabled; press <strong>A</strong> on it only if it is off. Press <strong>Start</strong> to save and reboot.</li>
+  <li>Back up your save (for example with Checkpoint), then power off the 3DS.</li>
+  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.0-beta.zip</code> and copy the <code>000400000009ef00</code> folder to <code>sd:/luma/titles/</code>. Create the <code>titles</code> folder if it does not exist.</li>
+  <li>Move <code>code.bin</code> out of the <code>exefs</code> folder into the title folder, so it sits next to <code>romfs</code>:
+    <ul>
+      <li>From: <code>sd:/luma/titles/000400000009ef00/exefs/code.bin</code></li>
+      <li>To: <code>sd:/luma/titles/000400000009ef00/code.bin</code></li>
+      <li>Then delete the empty <code>exefs</code> folder. Luma3DS reads <code>code.bin</code> from the title folder, not from an <code>exefs</code> subfolder.</li>
+    </ul>
+  </li>
+  <li>Put the SD card back and launch the Japanese game from the HOME menu.</li>
+</ol>
+<p>The files must end up here:</p>
+<pre>sd:/luma/titles/000400000009ef00/code.bin
+sd:/luma/titles/000400000009ef00/romfs/...</pre>
+
+<h2>How to check that the patch is active</h2>
+<p>When the patch loads, the boot splash shows the StepHackerZ card on the top screen and the Rocket Company and Jupiter logos on the bottom screen. Then the opening movie plays and the title screen shows the English logo and <strong>Touch to Start</strong>.</p>
+<p>If you still see the plain Japanese game, check that the folder names are exact: <code>000400000009ef00</code> (digits only, lowercase letters only in <code>exefs</code> and <code>romfs</code>) and that <code>romfs</code> contains files such as <code>Script_Area010.dat</code> and <code>TitleU_CorpLogo1.jtex</code>.</p>
+
+<h2>Update or uninstall</h2>
+<p>Close the game or emulator first. Mods do not change the game or your save files.</p>
+<ul>
+  <li><strong>Update:</strong> download the new ZIP and repeat the install steps, replacing the old files.</li>
+  <li><strong>Uninstall in Azahar:</strong> delete <code>load/mods/000400000009ef00/</code>. Delete only this title's folder; keep the folders of other games.</li>
+  <li><strong>Uninstall on 3DS:</strong> delete <code>sd:/luma/titles/000400000009ef00/</code>.</li>
+  <li>If you keep other mods for this title, use <code>FILES.txt</code> inside the ZIP to remove only the files that belong to this patch.</li>
+</ul>
+
+<h2>Included in this patch</h2>
+<ul>
+  <li><strong>Text (100 data files):</strong> all 79 <code>Script_*.dat</code> story scripts and 21 <code>IdxRes_*.dat</code> text files: story scenes, battle text, tutorials, menus, mail, missions, Medarotch apps and staff credits.</li>
+  <li><strong>Graphics (281 textures):</strong> interface screens, battle and menu labels, Medarotch apps, tutorial cards, mission screens, item and part textures, 36 letter/name atlas textures, the title logo textures and the 4 staff roll textures.</li>
+  <li><strong>Text box layouts (13 <code>.bjae</code> files):</strong> widened or re-fitted text boxes so the English lines fit.</li>
+  <li><strong>Code (<code>exefs/code.bin</code>):</strong> English strings for prompts, battle messages, menus and default names; English ROCKET COMPANY boot logo texture.</li>
+  <li><strong>Boot splash:</strong> StepHackerZ credits card composited with the Rocket Company and Jupiter logos.</li>
+</ul>
+<p>Some textures in the package, such as the Kuwagata title variants, are not shown by the Kabuto version.</p>
+
+<h2>Test status and known issues</h2>
+<ul>
+  <li>Static validation passed for all 79 script files, all graphics textures and the <code>code.bin</code> edits. The release ZIP was checked file by file against the deployed build: every file hash matches.</li>
+  <li>The patch was played and checked in Azahar 2127.1.1 on Windows: boot splash, title screen, save/load screens, opening story, Medabot Setup tutorial, Medarotch apps, menus, battles, results screens and the StepHackerZ boot splash.</li>
+  <li>Two help pages in <code>IdxRes_Tutorial.dat</code> (the Buddy List and Rankings pages) are translated and static-checked, but they were not reached during testing. They were not seen on screen.</li>
+  <li>A full playthrough from start to ending was not done.</li>
+  <li>Local wireless and online play were not tested.</li>
+  <li>Physical 3DS hardware with Luma3DS was not tested.</li>
+  <li>Game update 1.1 was not tested; use the base version.</li>
+  <li>Some staff-credit names use approximate romanizations.</li>
+  <li>Only <strong>Kabuto Ver.</strong> is supported. <strong>Kuwagata Ver.</strong> and <strong>Medarot Girls Mission</strong> are different games and are not supported.</li>
+</ul>
+
+<h2>Report an issue</h2>
+<p><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/issues">Open an issue</a> with the patch version, emulator version or hardware, the screen or location in the game, steps to reproduce the problem and a screenshot. Say if you loaded an in-game save, a new game or a save state. Do not upload ROMs, CIA files, keys or extracted game files.</p>
+
+<h2>Credits</h2>
+<p>Translation, tooling and boot splash artwork: <strong>StepPhone of the StepHackerZ</strong>. AI tools assisted the translation and scripting. <a href="https://ko-fi.com/stepphone">Support StepPhone</a>.</p>
+<p>Original game and artwork belong to their respective rights holders: © 2013 Rocket Co., Ltd. / Imagineer Co., Ltd. This is an unofficial fan project and is not affiliated with or endorsed by the rights holders.</p>
+<p>Also see my other patches: <a href="https://github.com/StepPhone/zoids-wild-infinity-blast-translation">Zoids Wild Infinity Blast</a>, <a href="https://github.com/StepPhone/zoids-battle-colosseum-english">Zoids Battle Colosseum</a>, <a href="https://github.com/StepPhone/zoids-dash-english">Zoids Dash</a>, <a href="https://github.com/StepPhone/monster-farm-ds-english">Monster Farm DS</a>, <a href="https://github.com/StepPhone/dragon-tamer-sound-spirit-english">Dragon Tamer: Sound Spirit</a>, <a href="https://github.com/StepPhone/snack-world-jp-english-patch">Snack World</a> and <a href="https://github.com/StepPhone/sanrio-timenet-kako-english">Sanrio Timenet</a>.</p>
+<p>See the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/CHANGELOG.md">changelog</a> for release details.</p>
+</body>
+</html>

@@ -31,10 +31,10 @@
 <p>Get the patch from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/tag/v1.0-beta">v1.0-beta release</a> or from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/tree/main/downloads">downloads folder</a>:</p>
 <table>
   <tr><th>File</th><th>SHA-256</th></tr>
-  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,200,434 bytes)</td><td><code>140aeb253a940d3d36df2c28500ff832a694adb40659f2d723755f160b4347f3</code></td></tr>
+  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,226,915 bytes)</td><td><code>c3e6386ed51803b5cf7905a6cec6fbbd8fcfb049e75248574edd5b6d31a189b0</code></td></tr>
 </table>
 <p>The checksum is also in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a>. Package verification data is in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/verification.json">verification.json</a>.</p>
-<p class="note">Updated 2026-12-25: fixes the female character-creation default name and the female-route dialogue and partner Medabot name. If you downloaded the ZIP before this date, download it again.</p>
+<p class="note">Updated 2026-12-25: fixes the female character-creation default name, the female-route dialogue and partner Medabot name, the speaker-nameplate font, and the remaining gender-specific dialogue found in a whole-game text audit. If you downloaded the ZIP before this date, download it again.</p>
 <p class="note">The automatic GitHub "Source code" ZIP files are the repository itself, not the patch. Use the download above.</p>
 
 <h2>What you need</h2>
@@ -97,8 +97,9 @@ sd:/luma/titles/000400000009ef00/romfs/...</pre>
 <ul>
   <li><strong>Text (100 data files):</strong> all 79 <code>Script_*.dat</code> story scripts and 21 <code>IdxRes_*.dat</code> text files: story scenes, battle text, tutorials, menus, mail, missions, Medarotch apps and staff credits.</li>
   <li><strong>Graphics (281 textures):</strong> interface screens, battle and menu labels, Medarotch apps, tutorial cards, mission screens, item and part textures, 36 letter/name atlas textures, the title logo textures and the 4 staff roll textures.</li>
+  <li><strong>Nameplate font (2 <code>MedarotACT_FontS</code> files):</strong> the original yellow speaker-nameplate font atlas (<code>MedarotACT_FontS.jtex</code>) and its glyph table (<code>MedarotACT_FontS.bin</code>), extended with ASCII glyphs in the original font and colours so every English speaker name renders at normal width.</li>
   <li><strong>Text box layouts (13 <code>.bjae</code> files):</strong> widened or re-fitted text boxes so the English lines fit.</li>
-  <li><strong>Code (<code>exefs/code.bin</code>):</strong> English strings for prompts, battle messages, menus and default names; English ROCKET COMPANY boot logo texture.</li>
+  <li><strong>Code (<code>exefs/code.bin</code>):</strong> English strings for prompts, battle messages, menus and default names; ASCII partner nameplate names (<code>Metabee</code>, <code>Rokusho</code>); English ROCKET COMPANY boot logo texture.</li>
   <li><strong>Boot splash:</strong> StepHackerZ credits card composited with the Rocket Company and Jupiter logos.</li>
 </ul>
 <p>Some textures in the package, such as the Kuwagata title variants, are not shown by the Kabuto version.</p>
@@ -107,7 +108,7 @@ sd:/luma/titles/000400000009ef00/romfs/...</pre>
 <ul>
   <li>Static validation passed for all 79 script files, all graphics textures and the <code>code.bin</code> edits. The release ZIP was checked file by file against the deployed build: every file hash matches.</li>
   <li>The patch was played and checked in Azahar 2127.1.1 on Windows: boot splash, title screen, save/load screens, opening story, Medabot Setup tutorial, Medarotch apps, menus, battles, results screens and the StepHackerZ boot splash.</li>
-  <li>Female protagonist (update 2026-12-25): checked in Azahar that the Enlistment Form shows the default name <code>Nami</code> when Female is selected, and that the girl route opening exam, tutorial dialogue and partner Medabot introduction (<code>Metabee</code>) display correctly. All 79 scripts were rebuilt with correct bank A/B/C text offsets; the boss and late-game bank B/C dialogue was static-checked only.</li>
+  <li>Female protagonist (update 2026-12-25): checked in Azahar that the Enlistment Form shows the default name <code>Nami</code> when Female is selected, and that the girl route opening exam, tutorial dialogue, partner Medabot introduction (<code>Metabee</code>), simulator task, Enji incident, Rogue Medabot battle and post-battle dialogue through the return home display correctly, with compact yellow speaker nameplates (<code>Yoshino</code>, <code>Nami</code>, <code>Kohaku</code>, <code>Metabee</code>). The partner-naming scene after the MMF team selection was not reached in this run. All 79 scripts were rebuilt with correct bank A/B/C text offsets and whole-game audited against the Japanese originals (27,950 records, all three banks; 353 girl-bank and 190 alternate-bank overrides present; 36 gender-specific or mistranslated lines corrected); boss and late-game bank B/C dialogue remains static-checked only.</li>
   <li>Two help pages in <code>IdxRes_Tutorial.dat</code> (the Buddy List and Rankings pages) are translated and static-checked, but they were not reached during testing. They were not seen on screen.</li>
   <li>A full playthrough from start to ending was not done.</li>
   <li>Local wireless and online play were not tested.</li>

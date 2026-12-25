@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0-beta — update 2026-12-25
+
+Fixes the female protagonist bug and republishes the v1.0-beta package.
+
+- **Female default name:** selecting Female on the Enlistment Form now shows the default name `Nami` instead of garbled characters. The default-name lookup in `code.bin` was moved out of a zero region that the game overwrites at runtime.
+- **Female-route dialogue and partner Medabot name:** all 79 `Script_*.dat` files now carry correct text-pool offsets for all three script text banks (record dwords d9/d10/d11; only d9 had been rebuilt before). This restores the girl route (bank B) and alternate-route (bank C) dialogue, including the partner Medabot introduction (`Metabee`).
+- Replaced the 13 remaining dynamic `<メダロット＊>` name tokens with literal `Metabee`.
+- Rebuilt the release ZIP, `SHA256SUMS.txt` and `verification.json`.
+
 ## v1.0-beta — 2026-12-20
 
 First public release.

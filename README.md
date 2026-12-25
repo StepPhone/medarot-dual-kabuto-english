@@ -1,6 +1,6 @@
 # Medarot Dual: Kabuto Ver. — English Translation
 
-By **StepPhone of the StepHackerZ**. **Patch v1.0-beta — first public release.**
+By **StepPhone of the StepHackerZ**. **Patch v1.0-beta — first public release, updated 2026-12-25.**
 
 An unofficial English fan translation for the Japanese Nintendo 3DS game **Medarot Dual: Kabuto Ver.** (メダロットDUAL カブトVer.), title ID **000400000009EF00** (product code CTR-P-AQVJ).
 
@@ -14,7 +14,7 @@ Get the patch from the [v1.0-beta release](https://github.com/StepPhone/medarot-
 
 | File | SHA-256 |
 | --- | --- |
-| `Medarot-Dual-Kabuto-English-v1.0-beta.zip` (5,197,251 bytes) | `e5196bf7d8057f675988be5b9211002028c002126b7d0d85c7be1cb1315120a0` |
+| `Medarot-Dual-Kabuto-English-v1.0-beta.zip` (5,200,434 bytes) | `140aeb253a940d3d36df2c28500ff832a694adb40659f2d723755f160b4347f3` |
 
 The checksum is also in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt). Package verification data is in [verification.json](verification.json).
 
@@ -98,6 +98,7 @@ Some textures in the package, such as the Kuwagata title variants, are not shown
 
 - Static validation passed for all 79 script files, all graphics textures and the `code.bin` edits. The release ZIP was checked file by file against the deployed build: every file hash matches.
 - The patch was played and checked in Azahar 2127.1.1 on Windows: boot splash, title screen, save/load screens, opening story, Medabot Setup tutorial, Medarotch apps, menus, battles, results screens and the StepHackerZ boot splash.
+- Female protagonist (update 2026-12-25): checked in Azahar that the Enlistment Form shows the default name `Nami` when Female is selected, and that the girl route opening exam, tutorial dialogue and partner Medabot introduction (`Metabee`) display correctly. All 79 scripts were rebuilt with correct bank A/B/C text offsets; the boss and late-game bank B/C dialogue was static-checked only.
 - Two help pages in `IdxRes_Tutorial.dat` (the Buddy List and Rankings pages) are translated and static-checked, but they were not reached during testing. They were not seen on screen.
 - A full playthrough from start to ending was not done.
 - Local wireless and online play were not tested.

@@ -23,7 +23,7 @@
 <body>
 <h1>Medarot Dual: Kabuto Ver. — English Translation</h1>
 <p><a class="btn" href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Download patch (ZIP)</a> <a href="https://github.com/StepPhone/medarot-dual-kabuto-english#readme">Installation guide on GitHub</a></p>
-<p>By <strong>StepPhone of the StepHackerZ</strong>. <strong>Patch v1.0-beta — first public release.</strong></p>
+<p>By <strong>StepPhone of the StepHackerZ</strong>. <strong>Patch v1.0-beta — first public release, updated 2026-12-25.</strong></p>
 <p>An unofficial English fan translation for the Japanese Nintendo 3DS game <strong>Medarot Dual: Kabuto Ver.</strong> (メダロットDUAL カブトVer.), title ID <strong>000400000009EF00</strong> (product code CTR-P-AQVJ).</p>
 <p>The patch is a LayeredFS mod package: it adds English text, English graphics and small code patches on top of your own Japanese game. It does not modify or include the game ROM. No ROM, CIA, update, emulator or save file is included.</p>
 
@@ -31,9 +31,10 @@
 <p>Get the patch from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/tag/v1.0-beta">v1.0-beta release</a> or from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/tree/main/downloads">downloads folder</a>:</p>
 <table>
   <tr><th>File</th><th>SHA-256</th></tr>
-  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,197,251 bytes)</td><td><code>e5196bf7d8057f675988be5b9211002028c002126b7d0d85c7be1cb1315120a0</code></td></tr>
+  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,200,434 bytes)</td><td><code>140aeb253a940d3d36df2c28500ff832a694adb40659f2d723755f160b4347f3</code></td></tr>
 </table>
 <p>The checksum is also in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a>. Package verification data is in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/verification.json">verification.json</a>.</p>
+<p class="note">Updated 2026-12-25: fixes the female character-creation default name and the female-route dialogue and partner Medabot name. If you downloaded the ZIP before this date, download it again.</p>
 <p class="note">The automatic GitHub "Source code" ZIP files are the repository itself, not the patch. Use the download above.</p>
 
 <h2>What you need</h2>
@@ -106,6 +107,7 @@ sd:/luma/titles/000400000009ef00/romfs/...</pre>
 <ul>
   <li>Static validation passed for all 79 script files, all graphics textures and the <code>code.bin</code> edits. The release ZIP was checked file by file against the deployed build: every file hash matches.</li>
   <li>The patch was played and checked in Azahar 2127.1.1 on Windows: boot splash, title screen, save/load screens, opening story, Medabot Setup tutorial, Medarotch apps, menus, battles, results screens and the StepHackerZ boot splash.</li>
+  <li>Female protagonist (update 2026-12-25): checked in Azahar that the Enlistment Form shows the default name <code>Nami</code> when Female is selected, and that the girl route opening exam, tutorial dialogue and partner Medabot introduction (<code>Metabee</code>) display correctly. All 79 scripts were rebuilt with correct bank A/B/C text offsets; the boss and late-game bank B/C dialogue was static-checked only.</li>
   <li>Two help pages in <code>IdxRes_Tutorial.dat</code> (the Buddy List and Rankings pages) are translated and static-checked, but they were not reached during testing. They were not seen on screen.</li>
   <li>A full playthrough from start to ending was not done.</li>
   <li>Local wireless and online play were not tested.</li>

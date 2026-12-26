@@ -20,6 +20,12 @@ The checksum is also in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt). Pa
 
 The automatic GitHub "Source code" ZIP files are the repository itself, not the patch. Use the download above.
 
+## English screenshots
+
+<a href="screenshots/parts-tutorial.png"><img src="screenshots/parts-tutorial.png" alt="Parts tutorial" width="48%"></a> <a href="screenshots/equipped-legs.png"><img src="screenshots/equipped-legs.png" alt="Equipped legs" width="48%"></a>
+
+<a href="screenshots/samurai-stats.png"><img src="screenshots/samurai-stats.png" alt="Samurai stats" width="48%"></a> <a href="screenshots/tiger-stats.png"><img src="screenshots/tiger-stats.png" alt="Tiger stats" width="48%"></a>
+
 ## What you need
 
 - Your own copy of the Japanese game **Medarot Dual: Kabuto Ver.** (Nintendo 3DS, title ID `000400000009EF00`).

@@ -2,7 +2,7 @@
 
 ## v1.0-beta — update 2026-12-28
 
-- **Battle dialogue clipping:** the Robottle bustup line "That hurt, you know! / Honestly!" (IdxRes_Medarotter_RobottleBustup, entry 349) was cut off on screen. It now reads "That hurt, jeez!" on one line, which fits the dialogue box.
+- **Battle dialogue clipping:** the Robottle bustup line (IdxRes_Medarotter_RobottleBustup, entry 349) was cut off on screen. It now reads "That really hurt! / Honestly!" on two lines, keeping both parts of the reaction. Measured width: "That really hurt!" 130 px, "Honestly!" 78 px. The earlier clipped text "That hurt, you kn" measured 141 px. Runtime screenshot of this line is not yet captured.
 - Rebuilt the release ZIP, `SHA256SUMS.txt` and `verification.json`.
 
 ## v1.0-beta — update 2026-12-25

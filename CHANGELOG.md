@@ -2,7 +2,8 @@
 
 ## v1.0-beta — update 2026-12-28
 
-- **Battle dialogue clipping:** the Robottle bustup line (IdxRes_Medarotter_RobottleBustup, entry 349) was cut off on screen. It now reads "That really hurt! / Honestly!" on two lines, keeping both parts of the reaction. Measured width: "That really hurt!" 130 px, "Honestly!" 78 px. The earlier clipped text "That hurt, you kn" measured 141 px. Runtime screenshot of this line is not yet captured.
+- **Battle dialogue clipping:** the Robottle battle caption (IdxRes_Medarotter_RobottleBustup, stream B entry 349, record row 22 / id 28) was cut off on screen. The caption bar is single-line with a hard 17-character cap, so the two-line text from the earlier build did not fit. It now reads `Ouch! Honestly!` (15 characters, one line), keeping both beats of `いたいじゃないのっ、も～！`: the pain complaint and "Honestly!". Measured: "That really hurt!" 130 px and "Honestly!" 78 px (two lines do not fit); the earlier clipped "That hurt, you kn" (17 characters) measured 141 px at the cut.
+- **Speaker confirmed at runtime:** the caption belongs to Chicory Natsuno (bustup `bu_219`), the client of Mission 02 "Practice Partner", not Mugio (`bu_313`). Captured in Azahar during the Mission 02 Robattle: `screenshots/robottle-bustup-chicory.png` shows "Ouch! Honestly!" fully visible on one line with Chicory's bustup. Rerun notes and route script: `docs/pool349_runtime.md`, `docs/rerun_pool349_route.py`.
 - Rebuilt the release ZIP, `SHA256SUMS.txt` and `verification.json`.
 
 ## v1.0-beta — update 2026-12-25

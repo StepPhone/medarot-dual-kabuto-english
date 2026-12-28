@@ -26,6 +26,8 @@ The automatic GitHub "Source code" ZIP files are the repository itself, not the 
 
 <a href="screenshots/samurai-stats.png"><img src="screenshots/samurai-stats.png" alt="Samurai stats" width="48%"></a> <a href="screenshots/tiger-stats.png"><img src="screenshots/tiger-stats.png" alt="Tiger stats" width="48%"></a>
 
+<a href="screenshots/robottle-bustup-chicory.png"><img src="screenshots/robottle-bustup-chicory.png" alt="Robattle battle caption: Ouch! Honestly! (Chicory)" width="48%"></a>
+
 ## What you need
 
 - Your own copy of the Japanese game **Medarot Dual: Kabuto Ver.** (Nintendo 3DS, title ID `000400000009EF00`).

@@ -1,6 +1,13 @@
-# Medarot Dual: Kabuto Ver. English Translation — v1.0-beta (updated 2026-12-25)
+# Medarot Dual: Kabuto Ver. English Translation — v1.0-beta (updated 2026-12-28)
 
 English fan translation for **Medarot Dual: Kabuto Ver.** (Nintendo 3DS, Japan, title ID `000400000009EF00`). By StepPhone of the StepHackerZ.
+
+## Update 2026-12-28
+
+Replaces the 2026-12-25 build. If you downloaded the ZIP before this date, download it again.
+
+- **Fixed:** the Robottle battle caption (index 349 of `IdxRes_Medarotter_RobottleBustup.dat`) was cut off on the caption bar. The bar is single-line with a hard 17-character cap, so the two-line wording from the 2026-12-25 build did not fit. It now reads `Ouch! Honestly!` (15 characters, one line), keeping both parts of `いたいじゃないのっ、も～！`: the pain complaint and "Honestly!".
+- **Speaker confirmed in game:** the caption is Chicory Natsuno's (bustup `bu_219`), the client of Mission 02 "Practice Partner" — not Mugio (`bu_313`). Captured in Azahar during the Mission 02 Robattle: `screenshots/robottle-bustup-chicory.png` shows "Ouch! Honestly!" fully visible on one line with Chicory's bustup. Rerun notes: `docs/pool349_runtime.md`, route script: `docs/rerun_pool349_route.py`.
 
 ## Update 2026-12-25
 
@@ -15,9 +22,9 @@ This replaces the earlier v1.0-beta ZIP (2026-12-20 and the first 2026-12-25 bui
 
 ## Download
 
-**Medarot-Dual-Kabuto-English-v1.0-beta.zip** (5,226,915 bytes)
+**Medarot-Dual-Kabuto-English-v1.0-beta.zip** (5,224,063 bytes)
 
-SHA-256: `c3e6386ed51803b5cf7905a6cec6fbbd8fcfb049e75248574edd5b6d31a189b0`
+SHA-256: `889b42c1d909614d93e21089656489a7081ac5be78b52878c23ff57c6f4e4403`
 
 Ready-to-install LayeredFS mod package (396 file replacements in `romfs`, including the 2 new nameplate font files, plus a patched `exefs/code.bin`). No ROM or builder needed. Use your own Japanese game.
 
@@ -42,6 +49,7 @@ Full steps for Azahar and Luma3DS, update/uninstall and troubleshooting are on t
 ## Test status and known issues
 
 - Checked in Azahar 2127.1.1 on Windows: boot splash, title, save/load, opening story, Medabot Setup tutorial, Medarotch apps, menus, battles, results.
+- Robottle battle caption (2026-12-28): the Mission 02 Robattle against Chicory was played in Azahar and the caption bar showed `Ouch! Honestly!` on one line with Chicory's bustup, fully visible and unclipped (`screenshots/robottle-bustup-chicory.png`).
 - Female protagonist (2026-12-25): Enlistment Form Female default name, opening exam dialogue, tutorial partner introduction, simulator task, Enji incident, Rogue Medabot battle and post-battle dialogue through the return home verified in Azahar, including the yellow speaker nameplates. The remaining girl-route scenes (including partner naming) and the alternate-route bank B/C text are static-checked only (all 27,950 records, all three banks, zero offset mismatches; whole-game gender audit of all scripts and IdxRes text).
 - Two tutorial help pages (Buddy List and Rankings) are translated and static-checked but were not reached on screen.
 - Not tested: physical 3DS with Luma3DS, full playthrough, local wireless/online play, game update 1.1.

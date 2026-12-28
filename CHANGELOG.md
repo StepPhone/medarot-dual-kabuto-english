@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0-beta — update 2026-12-28
+
+- **Battle dialogue clipping:** the Robottle bustup line "That hurt, you know! / Honestly!" (IdxRes_Medarotter_RobottleBustup, entry 349) was cut off on screen. It now reads "That hurt, jeez!" on one line, which fits the dialogue box.
+- Rebuilt the release ZIP, `SHA256SUMS.txt` and `verification.json`.
+
 ## v1.0-beta — update 2026-12-25
 
 Fixes the female protagonist bug, the speaker-nameplate font and the remaining gender-specific dialogue, and republishes the v1.0-beta package.

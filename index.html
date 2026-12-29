@@ -23,16 +23,16 @@
 </head>
 <body>
 <h1>Medarot Dual: Kabuto Ver. — English Translation</h1>
-<p><a class="btn" href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Download patch (ZIP)</a> <a href="https://github.com/StepPhone/medarot-dual-kabuto-english#readme">Installation guide on GitHub</a></p>
-<p>By <strong>StepPhone of the StepHackerZ</strong>. <strong>Patch v1.0-beta — first public release, updated 2026-12-25.</strong></p>
+<p><a class="btn" href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.1-beta/Medarot-Dual-Kabuto-English-v1.1-beta.zip">Download patch (ZIP)</a> <a href="https://github.com/StepPhone/medarot-dual-kabuto-english#readme">Installation guide on GitHub</a></p>
+<p>By <strong>StepPhone of the StepHackerZ</strong>. <strong>Patch v1.1-beta — updated 2026-12-29 (apron and shirt textures added).</strong></p>
 <p>An unofficial English fan translation for the Japanese Nintendo 3DS game <strong>Medarot Dual: Kabuto Ver.</strong> (メダロットDUAL カブトVer.), title ID <strong>000400000009EF00</strong> (product code CTR-P-AQVJ).</p>
 <p>The patch is a LayeredFS mod package: it adds English text, English graphics and small code patches on top of your own Japanese game. It does not modify or include the game ROM. No ROM, CIA, update, emulator or save file is included.</p>
 
 <h2>Download</h2>
-<p>Get the patch from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/tag/v1.0-beta">v1.0-beta release</a> or from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/tree/main/downloads">downloads folder</a>:</p>
+<p>Get the patch from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/tag/v1.1-beta">v1.1-beta release</a> or from the <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/tree/main/downloads">downloads folder</a>:</p>
 <table>
   <tr><th>File</th><th>SHA-256</th></tr>
-  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.0-beta/Medarot-Dual-Kabuto-English-v1.0-beta.zip">Medarot-Dual-Kabuto-English-v1.0-beta.zip</a> (5,226,915 bytes)</td><td><code>c3e6386ed51803b5cf7905a6cec6fbbd8fcfb049e75248574edd5b6d31a189b0</code></td></tr>
+  <tr><td><a href="https://github.com/StepPhone/medarot-dual-kabuto-english/releases/download/v1.1-beta/Medarot-Dual-Kabuto-English-v1.1-beta.zip">Medarot-Dual-Kabuto-English-v1.1-beta.zip</a> (5,226,915 bytes)</td><td><code>c3e6386ed51803b5cf7905a6cec6fbbd8fcfb049e75248574edd5b6d31a189b0</code></td></tr>
 </table>
 <p>The checksum is also in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a>. Package verification data is in <a href="https://github.com/StepPhone/medarot-dual-kabuto-english/blob/main/verification.json">verification.json</a>.</p>
 <p class="note">Updated 2026-12-28: fixes the clipped Robottle battle caption (it now reads <code>Ouch! Honestly!</code> on one line), plus the 2026-12-25 fixes: the female character-creation default name, the female-route dialogue and partner Medabot name, the speaker-nameplate font, and the remaining gender-specific dialogue found in a whole-game text audit. If you downloaded the ZIP before this date, download it again.</p>
@@ -57,7 +57,7 @@
 <h2>Install in Azahar</h2>
 <ol>
   <li>Close Azahar completely.</li>
-  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.0-beta.zip</code>. You get one folder named <code>000400000009ef00</code> with <code>exefs</code>, <code>romfs</code> and <code>FILES.txt</code> inside it.</li>
+  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.1-beta.zip</code>. You get one folder named <code>000400000009ef00</code> with <code>exefs</code>, <code>romfs</code> and <code>FILES.txt</code> inside it.</li>
   <li>In Azahar, right-click <strong>Medarot Dual - Kabuto Ver.</strong> in the game list and choose <strong>Open Mods Location</strong>.
     <br>If your build does not show this option, open the <strong>File</strong> menu, choose <strong>Open Azahar Folder</strong>, then open <code>load/mods/</code>. Create the <code>mods</code> folder if it does not exist.</li>
   <li>Copy the extracted <code>000400000009ef00</code> folder into that <code>mods</code> folder.
@@ -75,7 +75,7 @@ Azahar user folder/load/mods/000400000009ef00/romfs/...</pre>
 <ol>
   <li>Make sure Luma3DS game patching is on. Hold <strong>Select</strong> while you power on the 3DS to open the Luma3DS config. Check that <strong>Enable game patching</strong> is enabled; press <strong>A</strong> on it only if it is off. Press <strong>Start</strong> to save and reboot.</li>
   <li>Back up your save (for example with Checkpoint), then power off the 3DS.</li>
-  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.0-beta.zip</code> and copy the <code>000400000009ef00</code> folder to <code>sd:/luma/titles/</code>. Create the <code>titles</code> folder if it does not exist.</li>
+  <li>Extract <code>Medarot-Dual-Kabuto-English-v1.1-beta.zip</code> and copy the <code>000400000009ef00</code> folder to <code>sd:/luma/titles/</code>. Create the <code>titles</code> folder if it does not exist.</li>
   <li>Move <code>code.bin</code> out of the <code>exefs</code> folder into the title folder, so it sits next to <code>romfs</code>:
     <ul>
       <li>From: <code>sd:/luma/titles/000400000009ef00/exefs/code.bin</code></li>

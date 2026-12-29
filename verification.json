@@ -1,9 +1,9 @@
 {
- "package": "Medarot-Dual-Kabuto-English-v1.0-beta.zip",
- "version": "v1.0-beta",
+ "package": "Medarot-Dual-Kabuto-English-v1.1-beta.zip",
+ "version": "v1.1-beta",
  "game": "Medarot Dual: Kabuto Ver. (Japan), title ID 000400000009ef00",
- "built_utc": "2026-12-29T03:43:32Z",
- "zip_sha256": "468bd3abe29be855f990f8b30fbe403d868d311bb512d8d6717df1981eac6da8",
+ "built_utc": "2026-12-29T07:21:49Z",
+ "zip_sha256": "ede2e339437589e90f32cd162b46721543c9d1952146c136fdb2ddea75476c2b",
  "zip_bytes": 5404754,
  "file_count": 413,
  "romfs_files": 411,

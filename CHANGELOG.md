@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.0-beta — update 2026-12-29
+## v1.1-beta — 2026-12-29
 
 - **Apron and shirt textures:** 15 more textures are included (`bu_254_00`–`05`, `bu_254_07`, `bu_316_00`–`07`) with the English apron and shirt wording. Each package file matches the deployed build (SHA-256).
 - **Not yet confirmed in game:** the files are in the package, but the game was not yet seen to display these bustups in Azahar. Please report if they look wrong.

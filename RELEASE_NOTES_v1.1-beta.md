@@ -1,4 +1,4 @@
-# Medarot Dual: Kabuto Ver. English Translation — v1.0-beta (updated 2026-12-28)
+# Medarot Dual: Kabuto Ver. English Translation — v1.1-beta (updated 2026-12-29)
 
 English fan translation for **Medarot Dual: Kabuto Ver.** (Nintendo 3DS, Japan, title ID `000400000009EF00`). By StepPhone of the StepHackerZ.
 
@@ -8,6 +8,13 @@ Replaces the 2026-12-25 build. If you downloaded the ZIP before this date, downl
 
 - **Fixed:** the Robottle battle caption (index 349 of `IdxRes_Medarotter_RobottleBustup.dat`) was cut off on the caption bar. The bar is single-line with a hard 17-character cap, so the two-line wording from the 2026-12-25 build did not fit. It now reads `Ouch! Honestly!` (15 characters, one line), keeping both parts of `いたいじゃないのっ、も～！`: the pain complaint and "Honestly!".
 - **Speaker confirmed in game:** the caption is Chicory Natsuno's (bustup `bu_219`), the client of Mission 02 "Practice Partner" — not Mugio (`bu_313`). Captured in Azahar during the Mission 02 Robattle: `screenshots/robottle-bustup-chicory.png` shows "Ouch! Honestly!" fully visible on one line with Chicory's bustup. Rerun notes: `docs/pool349_runtime.md`, route script: `docs/rerun_pool349_route.py`.
+
+## Update 2026-12-29
+
+New version v1.1-beta. Adds the apron and shirt textures.
+
+- **Added:** 15 apron and shirt bustup textures (`bu_254_00`–`05`, `bu_254_07`, `bu_316_00`–`07`) with the English apron and shirt wording. Each file in the package matches the deployed build (SHA-256).
+- **Not yet confirmed in game:** the files are in the package, but the game was not yet seen to display these bustups in Azahar. Please report if they look wrong.
 
 ## Update 2026-12-25
 
@@ -22,9 +29,9 @@ This replaces the earlier v1.0-beta ZIP (2026-12-20 and the first 2026-12-25 bui
 
 ## Download
 
-**Medarot-Dual-Kabuto-English-v1.0-beta.zip** (5,224,063 bytes)
+**Medarot-Dual-Kabuto-English-v1.1-beta.zip** (5,404,754 bytes)
 
-SHA-256: `889b42c1d909614d93e21089656489a7081ac5be78b52878c23ff57c6f4e4403`
+SHA-256: `ede2e339437589e90f32cd162b46721543c9d1952146c136fdb2ddea75476c2b`
 
 Ready-to-install LayeredFS mod package (411 file replacements in `romfs`, including the 2 new nameplate font files and 15 apron and shirt textures, plus a patched `exefs/code.bin`). No ROM or builder needed. Use your own Japanese game.
 

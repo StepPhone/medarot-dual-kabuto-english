@@ -84,7 +84,7 @@ counter): counter talk → Momoka intro → Mission 02 → Accept **Yes** → re
 
 - `screenshots/robottle-bustup-chicory.png` — proof screenshot, sha256
   `855a99f99f219b20e7a4800a49fd8a1d4a851c3636ebee7c49de54800ea3095c`.
-- Release package: `downloads/Medarot-Dual-Kabuto-English-v1.0-beta.zip` (rebuilt
+- Release package: `downloads/Medarot-Dual-Kabuto-English-v1.1-beta.zip` (rebuilt
   2026-12-28, hash in `downloads/SHA256SUMS.txt` and `verification.json`).
 - Source text: `IdxRes_Medarotter_RobottleBustup.dat` slot 349, stream B
   (`Ouch! Honestly!`), in the deployed overlay and in the ZIP.

@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0-beta — update 2026-12-29
+
+- **Apron and shirt textures:** 15 more textures are included (`bu_254_00`–`05`, `bu_254_07`, `bu_316_00`–`07`) with the English apron and shirt wording. Each package file matches the deployed build (SHA-256).
+- **Not yet confirmed in game:** the files are in the package, but the game was not yet seen to display these bustups in Azahar. Please report if they look wrong.
+- Package now has 411 file replacements in `romfs` (396 before) plus `exefs/code.bin`.
+- Rebuilt the release ZIP, `SHA256SUMS.txt` and `verification.json`.
+
 ## v1.0-beta — update 2026-12-28
 
 - **Battle dialogue clipping:** the Robottle battle caption (IdxRes_Medarotter_RobottleBustup, stream B entry 349, record row 22 / id 28) was cut off on screen. The caption bar is single-line with a hard 17-character cap, so the two-line text from the earlier build did not fit. It now reads `Ouch! Honestly!` (15 characters, one line), keeping both beats of `いたいじゃないのっ、も～！`: the pain complaint and "Honestly!". Measured: "That really hurt!" 130 px and "Honestly!" 78 px (two lines do not fit); the earlier clipped "That hurt, you kn" (17 characters) measured 141 px at the cut.

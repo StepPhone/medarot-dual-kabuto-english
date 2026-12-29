@@ -95,7 +95,7 @@ Close the game or emulator first. Mods do not change the game or your save files
 ## Included in this patch
 
 - **Text (100 data files):** all 79 `Script_*.dat` story scripts and 21 `IdxRes_*.dat` text files: story scenes, battle text, tutorials, menus, mail, missions, Medarotch apps and staff credits.
-- **Graphics (281 textures):** interface screens, battle and menu labels, Medarotch apps, tutorial cards, mission screens, item and part textures, 36 letter/name atlas textures, the title logo textures and the 4 staff roll textures.
+- **Graphics (296 textures):** interface screens, battle and menu labels, Medarotch apps, tutorial cards, mission screens, item and part textures, 36 letter/name atlas textures, the title logo textures and the 4 staff roll textures.
 - **Nameplate font (2 `MedarotACT_FontS` files):** the original yellow speaker-nameplate font atlas (`MedarotACT_FontS.jtex`) and its glyph table (`MedarotACT_FontS.bin`), extended with ASCII glyphs in the original font and colours so every English speaker name renders at normal width.
 - **Text box layouts (13 `.bjae` files):** widened or re-fitted text boxes so the English lines fit.
 - **Code (`exefs/code.bin`):** English strings for prompts, battle messages, menus and default names; ASCII partner nameplate names (`Metabee`, `Rokusho`); English ROCKET COMPANY boot logo texture.

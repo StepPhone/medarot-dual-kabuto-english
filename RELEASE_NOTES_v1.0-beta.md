@@ -26,7 +26,7 @@ This replaces the earlier v1.0-beta ZIP (2026-12-20 and the first 2026-12-25 bui
 
 SHA-256: `889b42c1d909614d93e21089656489a7081ac5be78b52878c23ff57c6f4e4403`
 
-Ready-to-install LayeredFS mod package (396 file replacements in `romfs`, including the 2 new nameplate font files, plus a patched `exefs/code.bin`). No ROM or builder needed. Use your own Japanese game.
+Ready-to-install LayeredFS mod package (411 file replacements in `romfs`, including the 2 new nameplate font files and 15 apron and shirt textures, plus a patched `exefs/code.bin`). No ROM or builder needed. Use your own Japanese game.
 
 ## Quick install (Azahar)
 
